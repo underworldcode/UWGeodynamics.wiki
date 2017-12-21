@@ -1,2 +1,4 @@
 
-# Quick Visualization
+# coding: utf-8
+
+# # Quick Visualization
