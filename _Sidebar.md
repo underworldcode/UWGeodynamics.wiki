@@ -44,4 +44,4 @@
 [dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
 [pardelta]: https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Delta
-[rift]: https://github.com/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_1_ThermoMechanical_Model.ipynb
+[rift]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_1_ThermoMechanical_Model.ipynb
