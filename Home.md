@@ -8,23 +8,3 @@ As we think the low-level interface is more flexible, and in so allows for more 
 We hope that the user will naturally move to the low-level functionalities as he or her gets more confident, and by doing so will access the wide range of possibilities offered by Underworld.
 
 
-# Manual
-
-1. [Installation](01_Installation.ipynb)
-2. [Working with units](02_Working_with_units.ipynb)
-3. [Scaling](03_Scaling.ipynb)
-4. [The Model](04_The_Model.ipynb)
-5. [Materials](05_Materials.ipynb)
-6. [Velocity / Kinematic boundary conditions](06_Velocity_Boundary_conditions.ipynb)
-7. [Temperature Boundary Conditions](07_Temperature_Boundary_Conditions.ipynb)
-8. [Initialize / Run the Model](08_Model_Run.ipynb)
-9. [Saving data](09_Saving_data.ipynb)
-10. [Add Passive Tracers](10_Passive_Tracers.ipynb)
-11. [Advect the mesh](11_Mesh_advection.ipynb)
-12. [Quick Visualization](12_Quick_Visualization.ipynb)
-13. [Melt](13_Melt.ipynb)
-14. [Rheology](14_Rheology.ipynb)
-15. [3D](15_3D.ipynb)
-16. [Frictional Boundaries](16_Frictional_Boundaries.ipynb)
-17. [Visugrids](17_Visugrids.ipynb)
-18. [Personalizing UWGeodynamics](18_configuration.ipynb)
