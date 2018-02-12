@@ -34,7 +34,7 @@
     - [Pure Shear example][pureshear]
 * Tutorials
     - [1 Simple Rift][rift]
-    - [2 Melt][melt]
+    - [2 Melt][melttuto]
     - [3 Sandbox Extension][sandboxextension]
     - [4 Sandbox Compression][sandboxcompression]
     - [5 Simple Convergence][simpleconvergence]
@@ -83,7 +83,7 @@
 
 
 [rift]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_1_ThermoMechanical_Model.ipynb
-[melt]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_2_Melt.ipynb
+[melttuto]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_2_Melt.ipynb
 [sandboxextension]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_3_SandboxExtension_static_mesh.ipynb
 [sandboxcompression]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_4_NumericalSandboxCompression.ipynb
 [simpleconvergence]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/tutorials/Tutorial_5_Convergence_Model.ipynb
