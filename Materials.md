@@ -25,6 +25,25 @@ Lets create a material called "Material 1".
 >>> material1 = Model.add_material(name="Material 1")
 ```
 
+Lets now have a look at our newly defined material:
+
+```python
+>>> material1
+```
+
+ | **Material 1**             |                | 
+ | ---------------------------| ---------------| 
+ | Density                    | Constant (0.0) | 
+ | Radiogenic Heat Production | 0.0            | 
+ | Diffusivity                | None           |   
+ | Capacity                   | None           | 
+ | Min Viscosity Limit        | None           | 
+ | Max Viscosity Limit        | None           | 
+ | **Rheology**               |                | 
+
+
+You can see that there is not much defined yet. The material density is 0.0 and the radiogenic heat production is also 0.0. etc.
+
 ```python
 >>> Model.materials
 ```
