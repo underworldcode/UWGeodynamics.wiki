@@ -56,6 +56,7 @@ There is a range of shapes available:
 >>> material4 = Model.add_material(name="Material 4", shape=polygon)
 >>> Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
+[[/img/polygon.png]]
 
 #### Box
 
