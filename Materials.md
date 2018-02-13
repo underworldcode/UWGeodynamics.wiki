@@ -27,8 +27,6 @@ Lets create a material called "Material 1".
 
 ## Material shape
 
-<<<<<<< HEAD
-=======
 A material (or a phase) is first defined by the space it takes in the box (its shape).
 
 There is a range of shapes available:
@@ -42,7 +40,6 @@ There is a range of shapes available:
 
 ### Layers
 
->>>>>>> 230f30e6562a181bdea6a1f9386883fccd73c564
 ```python
 >>> shape = GEO.shapes.Layer(top=30.*u.kilometer, bottom=0.*u.kilometer)
 >>> material2 = Model.add_material(name="Material 2", shape=shape)
