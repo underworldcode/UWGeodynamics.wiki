@@ -10,16 +10,15 @@ We recommend using SI units but other systems are also available.
 
 
 ```python
-import UWGeodynamics as GEO
-
-u = GEO.UnitRegistry
+>>> import UWGeodynamics as GEO
+>>> u = GEO.UnitRegistry
 ```
 
 or simply
 
 
 ```python
-u = GEO.u
+>>> u = GEO.u
 ```
 
 You can have a quick overview of all the units available by hitting  <kbd>tab</kbd> after the "." of the
@@ -30,14 +29,14 @@ u object.
 Quantities can then be defined as follow:
 
 ```python
-length = 100. * u.kilometer
-width = 50. * u.kilometer
-gravity = 9.81 * u.meter / u.second**2
+>>> length = 100. * u.kilometer
+>>> width = 50. * u.kilometer
+>>> gravity = 9.81 * u.meter / u.second**2
 ```
 
 [Pint](https://pint.readthedocs.io/en/latest/) offers the possibility to append a prefix to the units. 
 1 million year can thus be defined as follow:
 
 ```python
-1.0 * u.megayear
+>>> 1.0 * u.megayear
 ```
