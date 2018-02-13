@@ -1,13 +1,13 @@
 
-# UWGeodynamics Installation Procedure
+# UWGeodynamics Local Installation Procedure
 
 
 ## Requirements
 
-- Underworld2
+- Underworld2 (Please refer to the [Underworld2](https://github.com/underworldcode/underworld2) documentation)
 
 
-## Pip install
+## Pip install (recommended)
 
 
 The UWGeodynamics module can be installed directly from the Python Package Index:
@@ -22,15 +22,15 @@ or
     pip install UWGeodynamics --user
 ```
 
-## GitHub
+## Install from sources
 
-The module is available through github at https://github.com/rbeucher/UWGeodynamics.git
+The module source files are available through [github](https://github.com/rbeucher/UWGeodynamics.git)
 
 ```
     git clone https://github.com/rbeucher/UWGeodynamics.git
 ```
 
-It can then be installed using
+It can then be installed globally on your system using
 
 ```
     pip install -e UWGeodynamics
@@ -53,7 +53,7 @@ The module can be installed on raijin using the same procedure
     pip install UWGeodynamics --user
 ```
 
-## Import the module
+## Importing the module
 
 
 We recommand using:

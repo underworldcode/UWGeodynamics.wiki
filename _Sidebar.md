@@ -1,31 +1,28 @@
 # Menu
 * [Home][home]
-* Installation
-    - [Quick start][quickinstall]
-    - [Kitematic][kitematic]
-    - [Docker Linux][dockerinstall]
+* Getting Started
+    - [Docker Container / Kitematic][gettingstarted]
     - [Local Install][localinstall]
-    - [Raijin Install][raijininstall]
-* Getting started
+    - [(NCI) Raijin Install][raijininstall]
 * Manual
-    - [SI units][units]
-    - [Scaling][scaling]
+    - [Using SI units][units]
+    - [Scaling a model][scaling]
     - [Create a Model][model]
-    - [Materials][materials]
-    - [Mechanical Boundary Conditions][mechanicalBCs]
-    - [Temperature BOundary Conditions][temperatureBCs]
-    - [Run Model][run]
+    - [Defining Materials][materials]
+    - [Defining Rheologies][rheologies]
+    - [Defining Mechanical Boundary Conditions][mechanicalBCs]
+    - [Defining Thermal Boundary Conditions][temperatureBCs]
+    - [Defining Frictional boundaries][frictional]
+    - [Running a Model][run]
     - [Saving data][saving]
-    - [Passive tracers][tracers]
-    - [Mesh advection][meshadvection]
-    - [Quick Visualisation][viz]
-    - [Melt][melt]
-    - [Define rheologies][rheologies]
-    - [3D Model][3d]
-    - [Frictional boundaries][frictional]
+    - [Tracking with Passive tracers][tracers]
     - [Visugrids][visugrid]
-    - [Personalising UWGeo][perso]
-* Examples
+    - [Static vs Deforming Mesh][meshadvection]
+    - [Quick Visualisation][viz]
+    - [Modeling Melt][melt]
+    - [Setting up a 3D Model][3d]
+    - [Personalising UWGeodynamics][perso]
+* Examples (Classic Underworld examples)
     - [Steady State heat][steadystateheat]
     - [Convection][convection]
     - [Blankenbach Benchmark][blankenbach]
@@ -33,7 +30,7 @@
     - [Slab Subduction][slabsubduction]
     - [Stress condition][stresscondition]
     - [Pure Shear example][pureshear]
-* Tutorials
+* Tutorials (Geodynamic problems)
     - [1 Simple Rift][rift]
     - [2 Melt][melttuto]
     - [3 Sandbox Extension][sandboxextension]
@@ -45,16 +42,12 @@
 * Parallelisation
     - [Docker container][dockpar]
     - [Cluster via MPI][mpirun]
-    - [Misc][perf]
     
 [home]: https://github.com/rbeucher/UWGeodynamics/wiki
-[quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
-[kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
-[dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
+[gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
 [localinstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
-[perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
-[dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
+[raijininstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 
 [units]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/02_Working_with_units.ipynb
 [scaling]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/03_Scaling.ipynb
