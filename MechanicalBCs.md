@@ -9,13 +9,13 @@ How to define boundary conditions and how to make sure those are consistent are 
 We will define a simple model for the sake of the example.
 
 ```python
-import UWGeodynamics as GEO
+>>> import UWGeodynamics as GEO
 
-u = GEO.u
+>>> u = GEO.u
 
-Model = GEO.Model(elementRes=(64, 64),
-                  minCoord=(0. * u.kilometer, 0. * u.kilometer),
-                  maxCoord=(64. * u.kilometer, 64. * u.kilometer))
+>>> Model = GEO.Model(elementRes=(64, 64),
+                      minCoord=(0. * u.kilometer, 0. * u.kilometer),
+                      maxCoord=(64. * u.kilometer, 64. * u.kilometer))
 ```
 Kinematic or mechanical boundary conditions are set using the **set_velocityBCs** method. 
 Conditions are defined for each wall (left, right, bottom, top, back and front (3D only)).
