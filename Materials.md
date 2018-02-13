@@ -1,16 +1,25 @@
 
 # UWGeodynamics Materials
 
+The *UWGeodynamics* module is designed around the idea of materials, which are essentially a way to define physical properties across the Model domain.
+
+First lets define a *Model*:
+
 
 ```python
 import UWGeodynamics as GEO
 
-u = GEO.u
+>>> u = GEO.u
 
-Model = GEO.Model(elementRes=(64,64),
-                  minCoord=(0.*u.kilometer, 0.* u.kilometer),
-                  maxCoord=(64.* u.kilometer, 64 * u.kilometer))
+>>> Model = GEO.Model(elementRes=(64,64),
+                      minCoord=(0.*u.kilometer, 0.* u.kilometer),
+                      maxCoord=(64.* u.kilometer, 64 * u.kilometer))
 ```
+
+Material can then be added to the model as follow. It is a good idea to give the material.
+The Model.add_material method will return a Material object. That object is a python object that will then be used to define the property of the material.
+
+Lets create a material called "Material 1".
 
 ```python
 material1 = Model.add_material(name="Material 1")
