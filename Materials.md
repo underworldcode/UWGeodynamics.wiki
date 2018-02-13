@@ -17,16 +17,16 @@ import UWGeodynamics as GEO
 ```
 
 Material can then be added to the model as follow. It is a good idea to give the material.
-The Model.add_material method will return a Material object. That object is a python object that will then be used to define the property of the material.
+The **Model.add_material** method will return a Material object. That object is a python object that will then be used to define the property of the material.
 
 Lets create a material called "Material 1".
 
 ```python
-material1 = Model.add_material(name="Material 1")
+>>> material1 = Model.add_material(name="Material 1")
 ```
 
 ```python
-Model.materials
+>>> Model.materials
 ```
 
 ## Material shape
