@@ -7,7 +7,7 @@
 * Manual
     - [Using SI units][units]
     - [Scaling a model][scaling]
-    - [Create a Model][model]
+    - [Creating a Model][model]
     - [Defining Materials][materials]
     - [Defining Rheologies][rheologies]
     - [Defining Mechanical Boundary Conditions][mechanicalBCs]
@@ -49,7 +49,7 @@
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
 [raijininstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 
-[units]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/02_Working_with_units.ipynb
+[units]: https://github.com/rbeucher/UWGeodynamics/wiki/Units
 [scaling]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/03_Scaling.ipynb
 [model]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/04_The_Model.ipynb
 [materials]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/05_Materials.ipynb
