@@ -6,7 +6,7 @@ Model can be scaled using a series of scaling coefficients
 
 
 ```python
-import UWGeodynamics as GEO
+>>> import UWGeodynamics as GEO
 ```
 
 The default scaling coefficients are defined as follow:
@@ -22,12 +22,12 @@ The default scaling coefficients are defined as follow:
 The scaling value can be changed by accessing each scaling coefficient as follow
 
 ```python
-u = GEO.u
-
-GEO.scaling.scaling["[length]"] = 3.0 * u.kilometer
-GEO.scaling.scaling["[mass]"] = 4.0 * u.kilogram
-GEO.scaling.scaling["[temperature]"] = 273.15 * u.degK
-GEO.scaling.scaling["[time]"] = 300 * u.years
+>>> u = GEO.u
+>>> 
+>>> GEO.scaling.scaling["[length]"] = 3.0 * u.kilometer
+>>> GEO.scaling.scaling["[mass]"] = 4.0 * u.kilogram
+>>> GEO.scaling.scaling["[temperature]"] = 273.15 * u.degK
+>>> GEO.scaling.scaling["[time]"] = 300 * u.years
 ```
 
 The unit entered are checked internally and an error is raised if the units are incompatible.
@@ -40,15 +40,15 @@ To scale a model, the user must define a serie of characteristic physical values
 Arguments with units will be scaled by the UWGeodynamics functions.
 
 ```python
-KL = 100 * u.kilometer  # Characteristic length
-Kt = 1. * u.year        # Characteristic time
-KM = 3000. * u.kilogram # Characteristic mass
-KT = 1200. * u.degK     # Characteristic temperature
-
-GEO.scaling.scaling["[length]"] = KL
-GEO.scaling.scaling["[time]"] = Kt
-GEO.scaling.scaling["[mass]"]= KM
-GEO.scaling.scaling["[temperature]"] = KT
+>>> KL = 100 * u.kilometer  # Characteristic length
+>>> Kt = 1. * u.year        # Characteristic time
+>>> KM = 3000. * u.kilogram # Characteristic mass
+>>> KT = 1200. * u.degK     # Characteristic temperature
+>>> 
+>>> GEO.scaling.scaling["[length]"] = KL
+>>> GEO.scaling.scaling["[time]"] = Kt
+>>> GEO.scaling.scaling["[mass]"]= KM
+>>> GEO.scaling.scaling["[temperature]"] = KT
 ```
 
 ## Tools
@@ -59,8 +59,8 @@ We provide 2 function to process the conversion:
 
 
 ```python
-GEO.nonDimensionalize
-GEO.Dimensionalize
+>>> GEO.nonDimensionalize
+>>> GEO.Dimensionalize
 ```
 
 The nonDimensionalize function is also available as:
@@ -73,7 +73,7 @@ The nonDimensionalize function is also available as:
 
 
 ```python
-length = 300. * u.kilometers
-scaled_length = GEO.nd(length)
-length_meters = GEO.Dimensionalize(scaled_length, u.meters)
+>>> length = 300. * u.kilometers
+>>> scaled_length = GEO.nd(length)
+>>> length_meters = GEO.Dimensionalize(scaled_length, u.meters)
 ```
