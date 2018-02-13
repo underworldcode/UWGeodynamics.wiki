@@ -5,23 +5,23 @@
     - [Local Install][localinstall]
     - [(NCI) Raijin Install][raijininstall]
 * Manual
-    - [Using SI units][units]
-    - [Scaling a model][scaling]
-    - [Creating a Model][model]
-    - [Defining Materials][materials]
-    - [Defining Rheologies][rheologies]
-    - [Defining Mechanical Boundary Conditions][mechanicalBCs]
-    - [Defining Thermal Boundary Conditions][temperatureBCs]
-    - [Defining Frictional boundaries][frictional]
-    - [Running a Model][run]
-    - [Saving data][saving]
-    - [Tracking with Passive tracers][tracers]
-    - [Visugrids][visugrid]
-    - [Static vs Deforming Mesh][meshadvection]
-    - [Quick Visualisation][viz]
-    - [Modeling Melt][melt]
-    - [Setting up a 3D Model][3d]
-    - [Personalising UWGeodynamics][perso]
+    - [Using SI units][Units]
+    - [Scaling a model][Scaling]
+    - [Creating a Model][The_Model]
+    - [Defining Materials][Materials]
+    - [Defining Rheologies][Rheologies]
+    - [Defining Mechanical Boundary Conditions][MechanicalBCs]
+    - [Defining Thermal Boundary Conditions][ThermalBCs]
+    - [Defining Frictional boundaries][FrictionalBCs]
+    - [Running a Model][RunModel]
+    - [Saving data][SavingData]
+    - [Tracking with Passive tracers][PassiveTracers]
+    - [Visugrids][Visugrids]
+    - [Static vs Deforming Mesh][StaticVsDeformingMesh]
+    - [Quick Visualisation][Viz]
+    - [Modeling Melt][Melt]
+    - [Setting up a 3D Model][3D]
+    - [Personalising UWGeodynamics][configureUWGeo]
 * Examples (Classic Underworld examples)
     - [Steady State heat][steadystateheat]
     - [Convection][convection]
@@ -40,8 +40,6 @@
     - [7 Simple 3D Model][simple3d]
     - [7 ViscoElastic][viscoelastic]
 * Parallelisation
-    - [Docker container][dockpar]
-    - [Cluster via MPI][mpirun]
     
 [home]: https://github.com/rbeucher/UWGeodynamics/wiki
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
@@ -50,22 +48,26 @@
 [raijininstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 
 [units]: https://github.com/rbeucher/UWGeodynamics/wiki/Units
-[scaling]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/03_Scaling.ipynb
-[model]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/04_The_Model.ipynb
-[materials]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/05_Materials.ipynb
-[mechanicalBCs]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/06_Velocity_Boundary_conditions.ipynb
-[temperatureBCs]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/07_Temperature_Boundary_Conditions.ipynb
-[run]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/08_Model_Run.ipynb
-[saving]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/09_Saving_data.ipynb
-[tracers]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/10_Passive_Tracers.ipynb
-[meshadvection]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/11_Mesh_advection.ipynb
-[viz]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/12_Quick_Visualization.ipynb
-[melt]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/13_Melt.ipynb
-[rheologies]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/14_Rheology.ipynb
-[3d]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/15_3D.ipynb
-[frictional]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/16_Frictional_Boundaries.ipynb
-[visugrid]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/17_Visugrids.ipynb
-[perso]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/18_configuring_UWGeodynamics.ipynb
+[scaling]: https://github.com/rbeucher/UWGeodynamics/wiki/Scaling
+[Units]: https://github.com/rbeucher/UWGeodynamics/wiki/Units
+[Scaling]: https://github.com/rbeucher/UWGeodynamics/wiki/Scaling
+[The_Model]:https://github.com/rbeucher/UWGeodynamics/wiki/The_Model
+[Materials]:https://github.com/rbeucher/UWGeodynamics/wiki/Materials
+[Rheologies]:https://github.com/rbeucher/UWGeodynamics/wiki/Rheologies
+[MechanicalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/MechanicalBCs
+[ThermalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/ThermalBCs
+[FrictionalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/FrictionalBCs
+[RunModel]:https://github.com/rbeucher/UWGeodynamics/wiki/RunModel
+[SavingData]:https://github.com/rbeucher/UWGeodynamics/wiki/SavingData
+[PassiveTracers]:https://github.com/rbeucher/UWGeodynamics/wiki/PassiveTracers
+[Visugrids]:https://github.com/rbeucher/UWGeodynamics/wiki/Visugrids
+[StaticVsDeformingMesh]:https://github.com/rbeucher/UWGeodynamics/wiki/StaticVsDeformingMesh
+[Viz]:https://github.com/rbeucher/UWGeodynamics/wiki/Viz
+[Melt]:https://github.com/rbeucher/UWGeodynamics/wiki/Melt
+[3D]:https://github.com/rbeucher/UWGeodynamics/wiki/3D
+[configureUWGeo]:https://github.com/rbeucher/UWGeodynamics/wiki/configureUWGeo
+
+    
 
 [steadystateheat]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_01_Steady_State_Heat.ipynb
 [convection]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_02_Convection_Example.ipynb
