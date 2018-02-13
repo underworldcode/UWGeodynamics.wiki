@@ -4,6 +4,7 @@
     - [Quick start][quickinstall]
     - [Kitematic][kitematic]
     - [Docker Linux][dockerinstall]
+    - [Local Install][localinstall]
     - [Raijin Install][raijininstall]
 * Getting started
 * Manual
@@ -50,10 +51,10 @@
 [quickinstall]: https://github.com/badlands-model/pyBadlands/wiki/Quick-install
 [kitematic]: https://github.com/badlands-model/pyBadlands/wiki/Kitematic
 [dockerinstall]: https://github.com/badlands-model/pyBadlands/wiki/Installation-via-Docker
+[localinstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 [perf]: https://github.com/badlands-model/pyBadlands/wiki/Improving-performance
 [dockpar]: https://github.com/badlands-model/pyBadlands/wiki/MPI-parallel-processing-on-the-Docker-notebooks
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
-[pardelta]: https://github.com/badlands-model/pyBadlands/wiki/Benchmarking:-Delta
 
 [units]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/02_Working_with_units.ipynb
 [scaling]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/manual/03_Scaling.ipynb
