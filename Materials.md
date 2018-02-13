@@ -91,6 +91,21 @@ There is a range of shapes available:
 
 [[/img/annulus.png]]
 
+#### Multi Shape
+
+Several shapes can be combined to form a material shape:
+
+```python
+>>> disk1 = GEO.shapes.Disk(center=(10. * u.kilometer, 10. * u.kilometer), radius=10.*u.kilometer)
+>>> disk2 = GEO.shapes.Disk(center=(20. * u.kilometer, 20. * u.kilometer), radius=5.*u.kilometer)
+>>> shape = GEO.shapes.MultiShape([disk1, disk2])
+>>> material6 = Model.add_material(name="Material 6", shape=shape)
+>>> Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+```
+
+[[/img/multishape.png]]
+
+
 
 ### Material attributes, property
 
@@ -98,6 +113,6 @@ There is a range of shapes available:
 >>> Model.density = 200. * u.kg / u.m**3
 >>> material2.density = 3000 * u.kilogram / u.meter**3
 >>> Fig = Model.plot.density(figsize=(400, 400))
-
+```
 [[/img/density.png]]
 
