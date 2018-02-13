@@ -15,7 +15,7 @@ The software is available for Windows, MacOsx and Linux.
 Be aware that on linux the installation may differ depending on the distribution you are running.
 
 2. Open Kitematic and search for the **underworld2_geodynamics** image.
-[[./img/kitematic.gif|alt=octocat]]
+[[/img/kitematic.gif|alt=octocat]]
 
 
 ## Getting help
