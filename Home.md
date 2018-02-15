@@ -7,4 +7,4 @@ As we think the low-level interface is more flexible, and in so allows for more 
 
 We hope that the user will naturally move to the low-level functionalities as he or her gets more confident, and by doing so will access the wide range of possibilities offered by Underworld.
 
-[[/img/cober.png|alt=cover]]
+[[/img/cover.png|alt=cover]]
