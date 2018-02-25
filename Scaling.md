@@ -24,10 +24,10 @@ The scaling value can be changed by accessing each scaling coefficient as follow
 ```python
 >>> u = GEO.u
 >>> 
->>> GEO.scaling.scaling["[length]"] = 3.0 * u.kilometer
->>> GEO.scaling.scaling["[mass]"] = 4.0 * u.kilogram
->>> GEO.scaling.scaling["[temperature]"] = 273.15 * u.degK
->>> GEO.scaling.scaling["[time]"] = 300 * u.years
+>>> GEO.scaling_coefficients["[length]"] = 3.0 * u.kilometer
+>>> GEO.scaling_coefficients["[mass]"] = 4.0 * u.kilogram
+>>> GEO.scaling_coefficients["[temperature]"] = 273.15 * u.degK
+>>> GEO.scaling_coefficients["[time]"] = 300 * u.years
 ```
 
 The unit entered are checked internally and an error is raised if the units are incompatible.
@@ -45,10 +45,10 @@ Arguments with units will be scaled by the UWGeodynamics functions.
 >>> KM = 3000. * u.kilogram # Characteristic mass
 >>> KT = 1200. * u.degK     # Characteristic temperature
 >>> 
->>> GEO.scaling.scaling["[length]"] = KL
->>> GEO.scaling.scaling["[time]"] = Kt
->>> GEO.scaling.scaling["[mass]"]= KM
->>> GEO.scaling.scaling["[temperature]"] = KT
+>>> GEO.scaling_coefficients["[length]"] = KL
+>>> GEO.scaling_coefficients["[time]"] = Kt
+>>> GEO.scaling_coefficients["[mass]"]= KM
+>>> GEO.scaling_coefficients["[temperature]"] = KT
 ```
 
 ## Tools
