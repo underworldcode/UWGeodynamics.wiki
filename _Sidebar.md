@@ -4,7 +4,7 @@
     - [Docker Container / Kitematic][gettingstarted]
     - [Local Install][localinstall]
     - [(NCI) Raijin Install][raijininstall]
-    - [Running on Pawsey Magnus][magnus]
+    - [Running on Pawsey Magnus][Magnus]
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
