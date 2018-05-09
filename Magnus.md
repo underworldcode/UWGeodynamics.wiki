@@ -1,3 +1,5 @@
+# Running on Pawsey / Magnus
+
 The recommended way to run Underworld / UWGeodynamics model is to use Shifter.
 Shifter is a wrapper around Docker that allows us to run docker containers on Magnus.
 
