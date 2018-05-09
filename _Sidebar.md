@@ -5,7 +5,6 @@
     - [Local Install][localinstall]
     - [(NCI) Raijin Install][raijininstall]
     - [Running on Pawsey Magnus][magnus]
-
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
