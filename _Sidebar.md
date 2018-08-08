@@ -56,7 +56,7 @@
 [Scaling]: https://github.com/rbeucher/UWGeodynamics/wiki/Scaling
 [The_Model]:https://github.com/rbeucher/UWGeodynamics/wiki/The_Model
 [Materials2D]:https://github.com/rbeucher/UWGeodynamics/wiki/Materials
-[Materials3D]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_24_Define_3D_volumes.ipynb.ipynb
+[Materials3D]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/development/examples/1_24_Define_3D_volumes.ipynb.ipynb
 [Rheologies]:https://github.com/rbeucher/UWGeodynamics/wiki/Rheologies
 [MechanicalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/MechanicalBCs
 [ThermalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/ThermalBCs
