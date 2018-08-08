@@ -9,7 +9,8 @@
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
     - [Creating a Model][The_Model]
-    - [Defining Materials][Materials]
+    - [Defining Materials and 2D Shapes][Materials3D]
+    - [Defining Materials and 3D Shapes][Materials2D]
     - [Defining Rheologies][Rheologies]
     - [Defining Mechanical Boundary Conditions][MechanicalBCs]
     - [Defining Thermal Boundary Conditions][ThermalBCs]
@@ -54,7 +55,8 @@
 [Units]: https://github.com/rbeucher/UWGeodynamics/wiki/Units
 [Scaling]: https://github.com/rbeucher/UWGeodynamics/wiki/Scaling
 [The_Model]:https://github.com/rbeucher/UWGeodynamics/wiki/The_Model
-[Materials]:https://github.com/rbeucher/UWGeodynamics/wiki/Materials
+[Materials2D]:https://github.com/rbeucher/UWGeodynamics/wiki/Materials
+[Materials3D]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_24_Define_3D_volumes.ipynb.ipynb
 [Rheologies]:https://github.com/rbeucher/UWGeodynamics/wiki/Rheologies
 [MechanicalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/MechanicalBCs
 [ThermalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/ThermalBCs
