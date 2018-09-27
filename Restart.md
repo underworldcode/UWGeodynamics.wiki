@@ -22,7 +22,7 @@ arguments:
   to restart from.
 
 * **restartFolder** is the folder where the program should look for previously
-  saved data.
+  saved data. It is set to **Model.outputs** by default.
 
 
 ```python
