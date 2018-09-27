@@ -5,6 +5,9 @@ When checkpointing a model, the model state is not explicitely
 saved, only the mesh, swarms and explicitely saved variables are...
 We thus need to recreate the **Model** object before restarting it.
 
+In practice, that means the user must run all commands preceding the
+**Model.run_for** command.
+
 When running the **Model.run_for** command *UWGeodynamics* will first check if an
 output already exists in the output folder. If it does, the program
 will attempt to reload the last available step.
