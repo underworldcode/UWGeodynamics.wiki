@@ -16,6 +16,7 @@
     - [Defining Thermal Boundary Conditions][ThermalBCs]
     - [Defining Frictional boundaries][FrictionalBCs]
     - [Running a Model][RunModel]
+    - [Restarting a Model][Restart]
     - [Saving data][SavingData]
     - [Tracking with Passive tracers][PassiveTracers]
     - [Visugrids][Visugrids]
@@ -62,6 +63,7 @@
 [ThermalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/ThermalBCs
 [FrictionalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/FrictionalBCs
 [RunModel]:https://github.com/rbeucher/UWGeodynamics/wiki/RunModel
+[Restart]:https://github.com/rbeucher/UWGeodynamics/wiki/Restart
 [SavingData]:https://github.com/rbeucher/UWGeodynamics/wiki/SavingData
 [PassiveTracers]:https://github.com/rbeucher/UWGeodynamics/wiki/PassiveTracers
 [Visugrids]:https://github.com/rbeucher/UWGeodynamics/wiki/Visugrids
