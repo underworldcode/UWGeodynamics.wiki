@@ -2,9 +2,8 @@
 # Restart the Model
 
 When checkpointing a model, the model state is not explicitely
-saved. Only the mesh, swarms and explicitely saved variables are...
-That means that we need to recreate the **Model** object before restarting it.
-In practice, this means the user must run the python script again.
+saved, only the mesh, swarms and explicitely saved variables are...
+We thus need to recreate the **Model** object before restarting it.
 
 When running the **Model.run_for** command *UWGeodynamics* will first check if an
 output already exists in the output folder. If it does, the program
@@ -13,14 +12,14 @@ will attempt to reload the last available step.
 The user can alter this behavior using the **restartStep** and **restartFolder**
 arguments:
 
-      - **restartStep** is None by default. The default behaviour is to look into
-      **restartFolder** for an existing output and attempt a restart from there.
-      Setting it to False will overwrite any existing outputs in the *output* folder.
-      If its value is an integer, this corresponds to the step number you want
-      to restart from.
+* **restartStep** is None by default. The default behaviour is to look into
+  **restartFolder** for an existing output and attempt a restart from there.
+  Setting it to False will overwrite any existing outputs in the *output* folder.
+  If its value is an integer, this corresponds to the step number you want
+  to restart from.
 
-      -**restartFolder** is the folder where the program should look for previously
-      saved data.
+* **restartFolder** is the folder where the program should look for previously
+  saved data.
 
 
 ```python
