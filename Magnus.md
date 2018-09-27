@@ -7,9 +7,6 @@ You can have a look at the [Pawsey documentation](https://support.pawsey.org.au/
 
 ## Pre-requisites
 
-**IMPORTANT:**
-
-Shifter is only available on *magnus-1* so you need to make sure that you access magnus-1 when you log in:
 
 ```
 ssh username@magnus-1.pawsey.org.au
@@ -19,7 +16,7 @@ ssh username@magnus-1.pawsey.org.au
 
 ```
 user@magnus-1:~>module load shifter
-user@magnus-1:~>shifterimg images
+user@magnus-1:~>shifter images
 magnus     docker     READY    17cc3c02ba   2018-05-09T08:47:59 rbeucher/underworld2_geodynamics:magnus
 ```
 
@@ -47,7 +44,6 @@ Following is an example of a SLURM file (*job.slurm*) showing how to run Tutoria
 #SBATCH --nodes=1
 #SBATCH --time=00:10:00
 #SBATCH --account=q97
-#SBATCH --image=docker:rbeucher/underworld2_geodynamics:magnus
 
 echo "PRINTING ENVIRONMENT"
 env
@@ -57,7 +53,7 @@ scontrol show job ${SLURM_JOBID} -ddd
 
 module load shifter
 
-srun -n 4 shifter python Tutorial_1_ThermoMechanical_Model.py
+srun -n4 shifter run --mpi rbeucher/underworld2_geodynamics:magnus python Tutorial_1_ThermoMechanical_Model.py 
 ```
 ## Running a job
 
