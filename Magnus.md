@@ -23,7 +23,7 @@ magnus     docker     READY    17cc3c02ba   2018-05-09T08:47:59 rbeucher/underwo
 The following command will pull the latest version of the image:
 
 ```
-shifterimg pull docker:rbeucher/underworld2_geodynamics:magnus
+shifter pull docker:rbeucher/underworld2_geodynamics:magnus
 ```
 
 ## Setting up a job
