@@ -6,7 +6,7 @@
 * [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall)
     - [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#requirements)
     - [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#local-installation)
-    - [Installation on NCI-Raijin]((https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#installation-on-nci-raijin)
+    - [Installation on NCI-Raijin](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#installation-on-nci-raijin)
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
