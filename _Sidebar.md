@@ -12,7 +12,7 @@ __[[Docker Installation]]__
 * [Docker Container / Kitematic][gettingstarted]
 * [Running on Pawsey Magnus][magnus]
 
-__[Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation)__
+__[[Local Installation]]__
 * [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#requirements)
 * [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#local-installation)
 
