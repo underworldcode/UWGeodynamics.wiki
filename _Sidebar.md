@@ -1,10 +1,9 @@
 # Menu
 * [Home][home]
-* Getting Started
+* Using Docker containers
     - [Docker Container / Kitematic][gettingstarted]
-    - [Local Install][localinstall]
-    - [(NCI) Raijin Install][raijininstall]
     - [Running on Pawsey Magnus][magnus]
+* [Local Installation][install]
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
