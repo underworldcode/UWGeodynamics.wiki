@@ -1,9 +1,7 @@
 
 _Content_
 + [Requirements](#requirements)
-+ [Local Installation](#local-installation)
-+ [Installation on NCI Raijin](#installation-on-nci-raijin)
-
++ [Installing UWGeodynamics](#local-installation)
 
 ### Requirements
 
@@ -13,7 +11,7 @@ _Content_
 #### Python libraries
 	- pint >= 0.8
 
-### Local Installation
+### Installing UWGeodynamics
 
 #### Pip install (recommended)
 
