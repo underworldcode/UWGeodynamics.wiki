@@ -1,4 +1,4 @@
----
+===
 
 __[[Home]]__
 
@@ -6,58 +6,65 @@ __[[About]]__
 
 __[[Contact]]__
 
----
+===
 
 __[[Docker Installation]]__
-* [Docker Container / Kitematic][gettingstarted]
-* [Running on Pawsey Magnus][magnus]
+
+- [[Install|docker-installation#install]]
+- [[Settings|docker-installation#settings]]
+- [[Kitematic|docker-installation#kitematic]]
 
 __[[Local Installation]]__
-* [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#requirements)
-* [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#local-installation)
 
-__[HPC Installation](https://github.com/rbeucher/UWGeodynamics/wiki/HPC-Installation)__
-* [Installation on NCI-Raijin](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#installation-on-nci-raijin)
+- [[Requirements|local-installation#requirements]]
+- [[Install|local-installation#install]]
 
-__[Manual]__
-* [Using SI units][Units]
-* [Scaling a model][Scaling]
-* [Creating a Model][The_Model]
-* [Defining Materials and 2D Shapes][Materials2D]
-* [Defining Materials and 3D Shapes][Materials3D]
-* [Defining Rheologies][Rheologies]
-* [Defining Mechanical Boundary Conditions][MechanicalBCs]
-* [Defining Thermal Boundary Conditions][ThermalBCs]
-* [Defining Frictional boundaries][FrictionalBCs]
-* [Running a Model][RunModel]
-* [Restarting a Model][Restart]
-* [Saving data][SavingData]
-* [Tracking with Passive tracers][PassiveTracers]
-* [Visugrids][Visugrids]
-* [Static vs Deforming Mesh][StaticVsDeformingMesh]
-* [Quick Visualisation][Viz]
-* [Modeling Melt][Melt]
-* [Setting up a 3D Model][3D]
-* [Personalising UWGeodynamics][configureUWGeo]
+__[[HPC Installation]]__
+
+- [[Installation on NCI-Raijin|hpc-installation#installation-on-nci-raijin]]
+
+__[[Getting Started]]__
+
+- [Using SI units][Units]
+- [Scaling a model][Scaling]
+- [Creating a Model][The_Model]
+- [Defining Materials and 2D Shapes][Materials2D]
+- [Defining Materials and 3D Shapes][Materials3D]
+- [Defining Rheologies][Rheologies]
+- [Defining Mechanical Boundary Conditions][MechanicalBCs]
+- [Defining Thermal Boundary Conditions][ThermalBCs]
+- [Defining Frictional boundaries][FrictionalBCs]
+- [Running a Model][RunModel]
+- [Restarting a Model][Restart]
+- [Saving data][SavingData]
+- [Tracking with Passive tracers][PassiveTracers]
+- [Visugrids][Visugrids]
+- [Static vs Deforming Mesh][StaticVsDeformingMesh]
+- [Quick Visualisation][Viz]
+- [Modeling Melt][Melt]
+- [Setting up a 3D Model][3D]
+- [Personalising UWGeodynamics][configureUWGeo]
 
 __[Examples (Classic Underworld examples]__
-* [Steady State heat][steadystateheat]
-* [Convection][convection]
-* [Blankenbach Benchmark][blankenbach]
-* [Stokes sinker][stokessinker]
-* [Slab Subduction][slabsubduction]
-* [Stress condition][stresscondition]
-* [Pure Shear example][pureshear]
+
+- [Steady State heat][steadystateheat]
+- [Convection][convection]
+- [Blankenbach Benchmark][blankenbach]
+- [Stokes sinker][stokessinker]
+- [Slab Subduction][slabsubduction]
+- [Stress condition][stresscondition]
+- [Pure Shear example][pureshear]
 
 __[Tutorials (Geodynamic problems]__
-* [1 Simple Rift][rift]
-* [2 Melt][melttuto]
-* [3 Sandbox Extension][sandboxextension]
-* [4 Sandbox Compression][sandboxcompression]
-* [5 Simple Convergence][simpleconvergence]
-* [6 Simple Surface Processes][simplespm]
-* [7 Simple 3D Model][simple3d]
-* [7 ViscoElastic][viscoelastic]
+
+- [1 Simple Rift][rift]
+- [2 Melt][melttuto]
+- [3 Sandbox Extension][sandboxextension]
+- [4 Sandbox Compression][sandboxcompression]
+- [5 Simple Convergence][simpleconvergence]
+- [6 Simple Surface Processes][simplespm]
+- [7 Simple 3D Model][simple3d]
+- [7 ViscoElastic][viscoelastic]
 
 __[Parallelisation]__
 
