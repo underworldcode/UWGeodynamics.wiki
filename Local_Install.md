@@ -4,13 +4,7 @@
 
 ## Requirements
 
-- A Working version of Underworld2 >=2.6.0
-
-(You can check what version is available by running)
-
-```bash
-module avail underworld
-```
+- A Working version of Underworld2 >=2.6.0 (Please refer to the Underworld documentation)
 
 ### Installing Underworld in NCI Raijin
 
