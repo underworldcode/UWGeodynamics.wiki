@@ -4,27 +4,21 @@
 
 ## Requirements
 
+- python >= 3.5
 - A Working version of Underworld2 >=2.6.0 (Please refer to the Underworld documentation)
-
-### Installing Underworld in NCI Raijin
-
-
-```
-
 
 ## Pip install (recommended)
 
-
-The UWGeodynamics module can be installed directly from the Python Package Index:
+The UWGeodynamics module can be installed directly from the Python Package Index (PIP):
 
 ```
-    pip install UWGeodynamics
+    pip3 install UWGeodynamics
 ```
 
 or
 
 ```
-    pip install UWGeodynamics --user
+    pip3 install UWGeodynamics --user
 ```
 
 ## Install from sources
@@ -38,31 +32,11 @@ The module source files are available through [github](https://github.com/rbeuch
 It can then be installed globally on your system using
 
 ```
-    pip install -e UWGeodynamics
+    pip3 install -e UWGeodynamics
 ```
 
 We recommend using a local install of the package
 
 ```
-    pip install -e UWGeodynamics --user
-```
-
-## Install on raijin
-
-
-The module can be installed on raijin using the same procedure
-
-
-```
-    module load python
-    pip install UWGeodynamics --user
-```
-
-## Importing the module
-
-
-We recommand using:
-
-```
-   import UWGeodynamics as GEO
+    pip3 install -e UWGeodynamics --user
 ```
