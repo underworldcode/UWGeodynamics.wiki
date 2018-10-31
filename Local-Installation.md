@@ -1,13 +1,9 @@
-
-# UWGeodynamics Local Installation
-
-
-## Requirements
+# Requirements
 
 - python >= 3.5
 - A Working version of Underworld2 >=2.6.0 (Please refer to the Underworld documentation)
 
-## Pip install (recommended)
+# Install from the Python Package Index (PIP)
 
 The UWGeodynamics module can be installed directly from the Python Package Index (PIP):
 
