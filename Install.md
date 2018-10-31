@@ -2,7 +2,7 @@
 _Content_
 + [Requirements](#requirements)
 + [Local Installation](#local-installation)
-+ [Installation on NCI-Raijin](#installation-on-nci-raijin
++ [Installation on NCI-Raijin](#installation-on-nci-raijin)
 
 
 ### Requirements
@@ -40,17 +40,8 @@ It can then be installed globally on your system using
 
 ### Installation on NCI Raijin
 
-We provide a compiled version of Underworld for users of the q97 group.
-We suggest you set up your local HOME directory as follow:
-
-First create a folder called `programs` which will contain the symlink to
-the Underworld installations.
-
-```bash
-mkdir programs
-```
-
-We provide several Underworld installations in the `/short/q97/Underworld` folder.
+We provide several compiled versions of Underworld to users of the q97 group 
+in the`/short/q97/Underworld`folder.
 
 The name of the installations use the following pattern `underworld_%branch_%date-of-compilation`
 
