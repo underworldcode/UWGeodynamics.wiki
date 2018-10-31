@@ -4,6 +4,9 @@
     - [Docker Container / Kitematic][gettingstarted]
     - [Running on Pawsey Magnus][magnus]
 * [Local Installation][install]
+    - [Requirements][install#requirements]
+    - [Local Installation][install#local-installation]
+    - [Installation on NCI-Raijin][install#installation-on-nci-raijin]
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
@@ -45,7 +48,7 @@
     
 [home]: https://github.com/rbeucher/UWGeodynamics/wiki
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
-[localinstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
+[install]: https://github.com/rbeucher/UWGeodynamics/wiki/Install
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
 [raijininstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 [magnus]: https://github.com/rbeucher/UWGeodynamics/wiki/Magnus
