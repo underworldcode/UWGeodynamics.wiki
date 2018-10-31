@@ -1,10 +1,12 @@
 ---
 
-__[Home]()__
+__[[Home|https://github.com/rbeucher/UWGeodynamics/wiki]]__
 
 __[About]()__
 
 __[Contact]()__
+
+---
 
 __[Docker Installation]__
 * [Docker Container / Kitematic][gettingstarted]
@@ -58,8 +60,7 @@ __[Tutorials (Geodynamic problems]__
 * [7 ViscoElastic][viscoelastic]
 
 __[Parallelisation]__
-    
-[home]: https://github.com/rbeucher/UWGeodynamics/wiki
+
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
 [install]: https://github.com/rbeucher/UWGeodynamics/wiki/Install
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
@@ -88,7 +89,7 @@ __[Parallelisation]__
 [3D]:https://github.com/rbeucher/UWGeodynamics/wiki/3D
 [configureUWGeo]:https://github.com/rbeucher/UWGeodynamics/wiki/configureUWGeo
 
-    
+
 
 [steadystateheat]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_01_Steady_State_Heat.ipynb
 [convection]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_02_Convection_Example.ipynb
