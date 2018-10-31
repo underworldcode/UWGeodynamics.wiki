@@ -6,16 +6,16 @@ __[About]()__
 
 __[Contact]()__
 
-__[Using Docker containers]__
+__[Docker Installation]__
 * [Docker Container / Kitematic][gettingstarted]
 * [Running on Pawsey Magnus][magnus]
 
-__[Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall)__
-* [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#requirements)
-* [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#local-installation)
+__[Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation)__
+* [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#requirements)
+* [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#local-installation)
 
 __[HPC Installation]__
-* [Installation on NCI-Raijin](https://github.com/rbeucher/UWGeodynamics/wiki/LocalInstall#installation-on-nci-raijin)
+* [Installation on NCI-Raijin](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#installation-on-nci-raijin)
 
 __[Manual]__
 * [Using SI units][Units]
