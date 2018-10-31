@@ -1,14 +1,14 @@
 ---
 
-__[[Home|https://github.com/rbeucher/UWGeodynamics/wiki]]__
+__[[Home]]__
 
-__[About]()__
+__[[About]]__
 
-__[Contact]()__
+__[[Contact]]__
 
 ---
 
-__[Docker Installation]__
+__[[Docker Installation]]__
 * [Docker Container / Kitematic][gettingstarted]
 * [Running on Pawsey Magnus][magnus]
 

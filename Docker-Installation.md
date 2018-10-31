@@ -1,12 +1,18 @@
-# Running UWGeodynamics
+_Content_
++ [Requirements](#requirements)
++ [Installing UWGeodynamics](#local-installation)
+
+## Docker Image / Container
+
+We strongly encourage users to run UWGeodynamics using the docker images we provide on 
+[Docker Hub](https://hub.docker.com/r/rbeucher/underworld2_geodynamics).
+
+Docker containers provide and easy-way to set up and distribute applications. 
+They also provide a safe and consistent environment which facilitate debugging and reproducibility of models.
+The image we provide contains all the dependencies and configuration files required to run Underworld models. 
+Users can start developping model as soon as they have downloaded the image, independently of the operating system running on their machine. 
 
 ## Docker container using [Kitematic](https://kitematic.com/)
-
-We strongly encourage users to run UWGeodynamics via [Kitematic](https://kitematic.com/) using the image we provide on docker-hub.
-
-Docker containers provides and easy-way to set up and distribute applications. 
-The image we provide contains all the dependencies and configuration files required to run Underworld models. 
-Users can start developping model as soon as they have downloaded the image, independently of the operating system running on their machine. Containers provide a safe and consistent environment which facilitate debugging and reproducibility of models.
 
 ## Getting UWGeodynamics docker image
 
@@ -19,7 +25,6 @@ Be aware that on linux the installation may differ depending on the distribution
 
 [[/img/kitematic.gif|alt=octocat]]
 
-
 ## Starting a container:
 
 You should now have a container appearing on the left side of your kitematic window.
@@ -28,13 +33,3 @@ A volume is a special directory that can be accessed from outside the container.
 It is the location you will use to save your results.
 
 
-
-
-## Getting help
-You can contact the team in a number of ways.
-
-**Scientific questions should be addressed to:**
-Romain Beucher: romain.beucher@unimelb.edu.au
-
-**Technical questions**
-Raise issues through the github issue tracker
