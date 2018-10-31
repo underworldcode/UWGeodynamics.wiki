@@ -1,5 +1,5 @@
 
-# UWGeodynamics Local Installation Procedure
+# UWGeodynamics Local Installation
 
 
 ## Requirements
