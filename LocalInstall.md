@@ -2,7 +2,7 @@
 _Content_
 + [Requirements](#requirements)
 + [Local Installation](#local-installation)
-+ [Installation on NCI-Raijin](#installation-on-nci-raijin)
++ [Installation on NCI Raijin](#installation-on-nci-raijin)
 
 
 ### Requirements
