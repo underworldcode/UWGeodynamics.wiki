@@ -14,7 +14,7 @@ __[Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Inst
 * [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#requirements)
 * [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#local-installation)
 
-__[HPC Installation]__
+__[HPC Installation]__(https://github.com/rbeucher/UWGeodynamics/wiki/HPC-Installation)
 * [Installation on NCI-Raijin](https://github.com/rbeucher/UWGeodynamics/wiki/Local-Installation#installation-on-nci-raijin)
 
 __[Manual]__
