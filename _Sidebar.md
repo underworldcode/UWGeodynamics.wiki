@@ -3,10 +3,10 @@
 * Using Docker containers
     - [Docker Container / Kitematic][gettingstarted]
     - [Running on Pawsey Magnus][magnus]
-* [Local Installation][install]
-    - [Requirements][install#requirements]
-    - [Local Installation][install#local-installation]
-    - [Installation on NCI-Raijin][install#installation-on-nci-raijin]
+* [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Install)
+    - [Requirements](https://github.com/rbeucher/UWGeodynamics/wiki/Install#requirements)
+    - [Local Installation](https://github.com/rbeucher/UWGeodynamics/wiki/Install#local-installation)
+    - [Installation on NCI-Raijin]((https://github.com/rbeucher/UWGeodynamics/wiki/Install#installation-on-nci-raijin)
 * Manual
     - [Using SI units][Units]
     - [Scaling a model][Scaling]
