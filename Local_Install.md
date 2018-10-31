@@ -4,7 +4,17 @@
 
 ## Requirements
 
-- Underworld2 (Please refer to the [Underworld2](https://github.com/underworldcode/underworld2) documentation)
+- A Working version of Underworld2 >=2.6.0
+(You can check what version is available by running)
+
+```bash
+module avail underworld
+```
+
+### Installing Underworld in NCI Raijin
+
+
+```
 
 
 ## Pip install (recommended)
