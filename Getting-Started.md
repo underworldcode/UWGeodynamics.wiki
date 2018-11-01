@@ -186,26 +186,26 @@ As you can see, most of the property are undefined.
 
 They are several ways to define the physical parameters of our Material.
 
-	- The first one is to add them directly when creating the object itself:
+- The first one is to add them directly when creating the object itself:
 
-	```python
-	import UWGeodynamics as GEO
+```python
+import UWGeodynamics as GEO
 
-	crust = GEO.Material(name="Crust", density=3000*u.kilogram/u.metre**3)
+crust = GEO.Material(name="Crust", density=3000*u.kilogram/u.metre**3)
 
-	```
+```
 
-	- The second option is to change the property after creating the **Material**:
-	
-        ```python
-	import UWGeodynamics as GEO
+- The second option is to change the property after creating the **Material**:
 
-	crust = GEO.Material(name="Crust")
-	crust.density = 3000. * u.kilogram / u.metre **3
+```python
+import UWGeodynamics as GEO
 
-	```
+crust = GEO.Material(name="Crust")
+crust.density = 3000. * u.kilogram / u.metre **3
 
-	The second option is often easier to read.
+```
+
+The second option is often easier to read.
 
 ** UWGeodynamics contains some basic dimensionality checks. Entering wrong units will
 raise an error **	
