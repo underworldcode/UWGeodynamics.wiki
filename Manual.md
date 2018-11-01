@@ -262,6 +262,7 @@ shape = GEO.shapes.Layer(top=30.*u.kilometer, bottom=0.*u.kilometer)
 material = Model.add_material(name="Material", shape=shape)
 
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("layers.png")
 ```
 [[/img/layers.png]]
 
@@ -278,6 +279,7 @@ polygon = GEO.shapes.Polygon(vertices=[(10.* u.kilometer, 10.*u.kilometer),
 material = Model.add_material(name="Material", shape=polygon)
 
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("polygon.png")
 ```
 
 [[/img/polygon.png]]
@@ -294,6 +296,7 @@ box = GEO.shapes.Box(top=10.* u.kilometer, bottom=5*u.kilometer,
 material = Model.add_material(name="Material", shape=box)
 
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("box.png")
 ```
 [[/img/box.png]]
 
@@ -308,6 +311,7 @@ disk = GEO.shapes.Disk(center=(32. * u.kilometer, 32. * u.kilometer), radius=10.
 material = Model.add_material(name="Material", shape=disk)
 
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("disk.png")
 ```
 [[/img/disk.png]]
 
@@ -324,6 +328,7 @@ annulus = GEO.shapes.Annulus(center=(35.*u.kilometer, 50.*u.kilometer),
 material = Model.add_material(name="Material", shape=annulus)
 
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("annulus.png")
 ```
 [[/img/annulus.png]]
 
@@ -342,6 +347,8 @@ disk2 = GEO.shapes.Disk(center=(20. * u.kilometer, 20. * u.kilometer), radius=5.
 shape = GEO.shapes.MultiShape([disk1, disk2])
 material = Model.add_material(name="Material", shape=shape)
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
+Fig.save("multishape.png")
+```
 
 [[/img/multishape.png]]
 
