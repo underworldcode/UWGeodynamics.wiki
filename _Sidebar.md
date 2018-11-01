@@ -23,17 +23,8 @@ __[[HPC Installation]]__
 
 - [[Installation on NCI-Raijin|hpc-installation#installation-on-nci-raijin]]
 
-__[[Getting Started]]__
+__[[Manual]]__
 
-- [Using SI units][Units]
-- [Scaling a model][Scaling]
-- [Creating a Model][The_Model]
-- [Defining Materials and 2D Shapes][Materials2D]
-- [Defining Materials and 3D Shapes][Materials3D]
-- [Defining Rheologies][Rheologies]
-- [Defining Mechanical Boundary Conditions][MechanicalBCs]
-- [Defining Thermal Boundary Conditions][ThermalBCs]
-- [Defining Frictional boundaries][FrictionalBCs]
 - [Running a Model][RunModel]
 - [Restarting a Model][Restart]
 - [Saving data][SavingData]
