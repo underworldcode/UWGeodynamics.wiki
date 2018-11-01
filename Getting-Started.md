@@ -8,7 +8,7 @@
 1. [The Material object](#the-material-object)
 1. [Materials attributes](#materials-attributes)
 1. [Rheologies](#rheologies)
-1. [Mechanical Boundary Conditions]](#mechanical-boundary-conditions)
+1. [Mechanical Boundary Conditions](#mechanical-boundary-conditions)
 1. [Thermal Boundary Conditions](#thermal-boundary-conditions)
 1. [Frictional Boundaries](#frictional-boundaries)
 
@@ -322,7 +322,7 @@ Fig = Model.plot.density(figsize=(400, 400))
 ```
 [[/img/density.png]]
 
-## Rheology
+## Material Rheologies
 
 ```python
 >>> import UWGeodynamics as GEO
@@ -368,11 +368,13 @@ Single parameters can then be modified
 >>> viscosity.activationEnergy = 300. * u.kilojoule
 ```
 
-## Plastic Rheology (Yield)
+### Plastic Rheology (Yield)
+
+#### Registry / Database
 
 [[/img/PlasticityRegistry.gif]]
 
-### User Defined
+#### User Defined
 
 
 ```python
