@@ -1,6 +1,6 @@
 
 ### Navigate this page
-1. [[The Jupyter notebook]]
+1. [[The Jupyter notebook|#the-jupyter-notebook]]
 1. [[Importing UWGeodynamics]]      
 1. [[Working with Units]]
 1. [[Scaling a Model]]
