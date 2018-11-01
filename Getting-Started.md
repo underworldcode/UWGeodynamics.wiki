@@ -1,16 +1,16 @@
 
 ### Navigate this page
-1. [[The Jupyter notebook]]
-1. [[Importing UWGeodynamics]]      
-1. [[Working with Units]]
-1. [[Scaling a Model]]
-1. [[The Model object]]
-1. [[The Material object]]
-1. [[Materials attributes]]
-1. [[Rheologies]]
-1. [[Mechanical Boundary Conditions]]
-1. [[Thermal Boundary Conditions]]
-1. [[Frictional Boundaries]]
+1. [The Jupyter notebook](#the-jupyter-notebook)
+1. [Importing UWGeodynamics](#importing-uwgeodynamics)      
+1. [Working with Units](#working-with-units)
+1. [Scaling a Model](#scaling-a-model)
+1. [The Model object](#the-model-object)
+1. [The Material object](#the-material-object)
+1. [Materials attributes](#materials-attributes)
+1. [Rheologies](#rheologies)
+1. [Mechanical Boundary Conditions]](#mechanical-boundary-conditions)
+1. [Thermal Boundary Conditions](#thermal-boundary-conditions)
+1. [Frictional Boundaries](#frictional-boundaries)
 
 ## The Jupyter notebook
 
@@ -234,18 +234,18 @@ There is a range of shapes available
 
 2D:
 
-- [[Layers]]
-- [[Polygons]]
-- [[Box]]
-- [[Disk]]
-- [[Annulus]]
-- [[MultiShape]] (Combination of any of the above)
+- [Layers](#layers)
+- [Polygons](#polygons)
+- [Box](#box)
+- [Disk](#disk)
+- [Annulus](#annulus)
+- [MultiShape](#multishape) (Combination of any of the above)
 
 3D:
 
-- [[Layers]]
-- [[Sphere]]
-- [[HalfSpace]]
+- [Layers](#Layers)
+- [Spheres](#spheres)
+- [HalfSpace](#halfspace)
 
 #### Layers
 
