@@ -1,11 +1,11 @@
 
 ### Navigate this page
-1. [[#The Jupyter notebook]]
-1. [[#Importing UWGeodynamics]]      
-1. [[#Working with Units]]
-1. [[#Scaling a Model]]
-1. [[#The Model object]]
-1. [[#The Material object]]
+1. [[The Jupyter notebook]]
+1. [[Importing UWGeodynamics]]      
+1. [[Working with Units]]
+1. [[Scaling a Model]]
+1. [[The Model object]]
+1. [[The Material object]]
 1. [[Materials attributes]]
 
 ## The Jupyter notebook
