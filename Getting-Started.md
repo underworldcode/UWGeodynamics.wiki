@@ -7,7 +7,7 @@
 1. [The Model object](#the-model-object)
 1. [The Material object](#the-material-object)
 1. [Materials attributes](#materials-attributes)
-1. [Rheologies](#rheologies)
+1. [Material Rheologies](#rheologies)
 1. [Mechanical Boundary Conditions](#mechanical-boundary-conditions)
 1. [Thermal Boundary Conditions](#thermal-boundary-conditions)
 1. [Frictional Boundaries](#frictional-boundaries)
@@ -309,7 +309,6 @@ disk2 = GEO.shapes.Disk(center=(20. * u.kilometer, 20. * u.kilometer), radius=5.
 shape = GEO.shapes.MultiShape([disk1, disk2])
 material6 = Model.add_material(name="Material 6", shape=shape)
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
-```
 
 [[/img/multishape.png]]
 
