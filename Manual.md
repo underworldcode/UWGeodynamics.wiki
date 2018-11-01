@@ -236,8 +236,8 @@ There is a range of shapes available
 
 2D:
 
-- [Layers](#layers)
-- [Polygons](#polygons)
+- [Layer](#layer)
+- [Polygon](#polygon)
 - [Box](#box)
 - [Disk](#disk)
 - [Annulus](#annulus)
@@ -245,15 +245,19 @@ There is a range of shapes available
 
 3D:
 
-- [Layers](#Layers)
+- [Layer](#Layers)
 - [Spheres](#spheres)
 - [HalfSpace](#halfspace)
 
-#### Layers
+#### Layer
 
 ```python
+import UWGeodynamics as GEO
+
+Model = GEO.Model()
 shape = GEO.shapes.Layer(top=30.*u.kilometer, bottom=0.*u.kilometer)
-material2 = Model.add_material(name="Material 2", shape=shape)
+material = Model.add_material(name="Material", shape=shape)
+
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
 [[/img/layers.png]]
@@ -261,20 +265,29 @@ Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 #### Polygon
 
 ```python
+import UWGeodynamics as GEO
+
+Model = GEO.Model()
 polygon = GEO.shapes.Polygon(vertices=[(10.* u.kilometer, 10.*u.kilometer),
                                        (20.* u.kilometer, 35.*u.kilometer),
                                        (35.* u.kilometer, 5.*u.kilometer)])
-material4 = Model.add_material(name="Material 4", shape=polygon)
+material = Model.add_material(name="Material", shape=polygon)
+
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
+
 [[/img/polygon.png]]
 
 #### Box
 
 ```python
+import UWGeodynamics as GEO
+
+Model = GEO.Model()
 box = GEO.shapes.Box(top=10.* u.kilometer, bottom=5*u.kilometer,
                      minX=10.*u.kilometer, maxX=15*u.kilometer)
-material4 = Model.add_material(name="Material 3", shape=box)
+material4 = Model.add_material(name="Material", shape=box)
+
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
 
@@ -283,8 +296,12 @@ Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 #### Disk
 
 ```python
+import UWGeodynamics as GEO
+
+Model = GEO.Model()
 disk = GEO.shapes.Disk(center=(32. * u.kilometer, 32. * u.kilometer), radius=10.*u.kilometer)
-material3 = Model.add_material(name="Material 3", shape=disk)
+material3 = Model.add_material(name="Material", shape=disk)
+
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
 [[/img/disk.png]]
@@ -292,11 +309,15 @@ Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 #### Annulus
 
 ```python
+import UWGeodynamics as GEO
+
+Model = GEO.Model()
 annulus = GEO.shapes.Annulus(center=(35.*u.kilometer, 50.*u.kilometer),
                              r1=5.*u.kilometer, 
                              r2=10.*u.kilometer)
 
-material5 = Model.add_material(name="Material 5", shape=annulus)
+material = Model.add_material(name="Material", shape=annulus)
+
 Fig = Model.plot.material(figsize=(400, 400), fn_size=3.0)
 ```
 [[/img/annulus.png]]
