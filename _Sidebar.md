@@ -25,17 +25,6 @@ __[[HPC Installation]]__
 
 __[[Manual]]__
 
-- [Running a Model][RunModel]
-- [Restarting a Model][Restart]
-- [Saving data][SavingData]
-- [Tracking with Passive tracers][PassiveTracers]
-- [Visugrids][Visugrids]
-- [Static vs Deforming Mesh][StaticVsDeformingMesh]
-- [Quick Visualisation][Viz]
-- [Modeling Melt][Melt]
-- [Setting up a 3D Model][3D]
-- [Personalising UWGeodynamics][configureUWGeo]
-
 __[Examples (Classic Underworld examples]__
 
 - [Steady State heat][steadystateheat]
