@@ -27,7 +27,7 @@ __[[Manual]]__
 
 __[Examples (Classic Underworld examples]__
 
-<---
+<--
 - [Steady State heat][steadystateheat]
 - [Convection][convection]
 - [Blankenbach Benchmark][blankenbach]
@@ -48,7 +48,7 @@ __[Tutorials (Geodynamic problems]__
 - [7 ViscoElastic][viscoelastic]
 
 __[Parallelisation]__
---->
+-->
 
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
 [install]: https://github.com/rbeucher/UWGeodynamics/wiki/Install
