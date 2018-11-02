@@ -1,8 +1,6 @@
-
 ### Navigate this page
 
 1. [Docker](#docker)
-
 1. [The Jupyter notebook](#the-jupyter-notebook)
 1. [Importing UWGeodynamics](#importing-uwgeodynamics)      
 1. [Working with Units](#working-with-units)
@@ -17,7 +15,6 @@
 1. [Passive tracers and grids](#passive-tracers-and-grids)
 1. [Running the Model](#running-the-model)
 1. [Restarting the Model](#restarting-the-model)
-
 
 ## Docker
 

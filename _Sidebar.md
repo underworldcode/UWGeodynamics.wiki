@@ -1,16 +1,9 @@
-===
 
 __[[Home]]__
-
 __[[About]]__
-
 __[[Contact]]__
 
-===
-
 __[[Manual]]__
-
-__[Examples__
 
 <!---
 - [Steady State heat][steadystateheat]
