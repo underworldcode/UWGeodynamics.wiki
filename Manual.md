@@ -702,7 +702,7 @@ By checkpointing we mean saving the data required to restart the Model.
 This includes the *mesh*, the *swarm* and all the associated variables.
 
 However, as the swarm and the swarm variables can be very large and
-can take a lot of space on disk, one can decide to save them only
+can take a lot of space on disk, the user can decide to save them only
 every second, third, fourth etc. checkpoint step.
 
 This is done passing the *restart_checkpoint* argument to the *Model.run_for*
