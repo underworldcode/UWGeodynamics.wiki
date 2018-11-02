@@ -8,24 +8,9 @@ __[[Contact]]__
 
 ===
 
-__[[Docker Installation]]__
-
-- [[Install|docker-installation#install]]
-- [[Settings|docker-installation#settings]]
-- [[Kitematic|docker-installation#kitematic]]
-
-__[[Local Installation]]__
-
-- [[Requirements|local-installation#requirements]]
-- [[Install|local-installation#install]]
-
-__[[HPC Installation]]__
-
-- [[Installation on NCI-Raijin|hpc-installation#installation-on-nci-raijin]]
-
 __[[Manual]]__
 
-__[Examples (Classic Underworld examples]__
+__[Examples__
 
 <!---
 - [Steady State heat][steadystateheat]

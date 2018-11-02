@@ -1,5 +1,8 @@
 
 ### Navigate this page
+
+1. [Docker](#docker)
+
 1. [The Jupyter notebook](#the-jupyter-notebook)
 1. [Importing UWGeodynamics](#importing-uwgeodynamics)      
 1. [Working with Units](#working-with-units)
@@ -14,6 +17,69 @@
 1. [Passive tracers and grids](#passive-tracers-and-grids)
 1. [Running the Model](#running-the-model)
 1. [Restarting the Model](#restarting-the-model)
+
+
+## Docker
+
+We strongly encourage users to run UWGeodynamics using the docker images we provide on 
+[Docker Hub](https://hub.docker.com/r/rbeucher/underworld2_geodynamics).
+
+Docker containers provide and easy-way to set up and distribute applications. 
+They also provide a safe and consistent environment which facilitate debugging and reproducibility of models.
+The image we provide contains all the dependencies and configuration files required to run Underworld models. 
+Users can start developping model as soon as they have downloaded the image, independently of the operating system running on their machine. 
+
+## Docker container using [Kitematic](https://kitematic.com/)
+
+### Getting UWGeodynamics docker image
+
+1. Download and Install [Kitematic](https://kitematic.com/) 
+The software is available for Windows, MacOsx and Linux.
+Be aware that on linux the installation may differ depending on the distribution you are running.
+
+2. Open Kitematic and search for the **underworld2_geodynamics** image.
+3. Create a container by clicking on the *Create* button.
+
+[[/img/kitematic.gif|alt=octocat]]
+
+### Starting a container:
+
+You should now have a container appearing on the left side of your kitematic window.
+The first thing to do now is to create a link between a local directory (A directory on your physical hard drive) and a volume directory inside the docker container.
+A volume is a special directory that can be accessed from outside the container. 
+It is the location you will use to save your results.
+
+## Local Installation
+
+## Requirements
+
+- Python >= 3.5
+- A Working version of Underworld2 >=2.6.0 (Please refer to the Underworld documentation)
+- pint >= 0.8
+
+## Install UWGeodynamics
+
+### Pip install (recommended)
+
+The UWGeodynamics module can be installed directly from the Python Package Index:
+
+```
+    pip3 install UWGeodynamics
+```
+
+### Install from sources
+
+The module source files are available through [github](https://github.com/rbeucher/UWGeodynamics.git)
+
+```
+    git clone https://github.com/rbeucher/UWGeodynamics.git
+```
+
+It can then be installed globally on your system using
+
+```
+    pip3 install -e UWGeodynamics
+```
 
 ## The Jupyter notebook
 
