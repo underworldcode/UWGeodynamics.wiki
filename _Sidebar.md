@@ -1,6 +1,8 @@
 
 __[[Home]]__
+
 __[[About]]__
+
 __[[Contact]]__
 
 __[[Manual]]__
