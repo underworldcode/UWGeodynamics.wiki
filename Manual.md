@@ -651,13 +651,13 @@ method.
 
 You have 2 options:
 
-	1. Run the model for some given number of steps:
-	```python
-           Model.run_for(nstep=10)
-	```	  
-	1. Specify an endTime
-	```python
-	   Model.run_for(endTime=1.0* u.megayears)
+1. Run the model for some given number of steps:
+```python
+   Model.run_for(nstep=10)
+```	  
+1. Specify an endTime
+```python
+   Model.run_for(endTime=1.0* u.megayears)
 	```
 
 #### Specify a timestep
@@ -675,21 +675,21 @@ The *Model.run_for* command provides a series of arguments to help
 you save the results at some regular.
 You can define:
 
-	1. A *checkpoint_interval*
-	```python
-           Model.run_for(endTime=1.0*u.megayears, 
-                         checkpoint_interval=0.1* u.megayears)
-	```
-	**The value passed to the checkpoint_interval must have 
-          units of time**
-	1. A list of checkpoint times:
-	```python
-           Model.run_for(endTime=1.0*u.megayears, 
-                         checkpoint_interval=0.1* u.megayears,
-                         checkpoint_times=[0.85 * u.megayears, 
-                                           0.21 * u.megayears])
-	```
-	**This can be used together or without the checkpoint_interval**
+1. A *checkpoint_interval*
+```python
+   Model.run_for(endTime=1.0*u.megayears, 
+                 checkpoint_interval=0.1* u.megayears)
+```
+**The value passed to the checkpoint_interval must have 
+  units of time**
+1. A list of checkpoint times:
+```python
+   Model.run_for(endTime=1.0*u.megayears, 
+                 checkpoint_interval=0.1* u.megayears,
+                 checkpoint_times=[0.85 * u.megayears, 
+                                   0.21 * u.megayears])
+```
+**This can be used together or without the checkpoint_interval**
 
 UWGeodynamics will save all the fields defined in the GEO.rcParams["default.outputs"] list.
 You can change that list before running the model.
