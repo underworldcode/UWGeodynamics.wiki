@@ -1,6 +1,7 @@
 ### Navigate this page
 
 1. [Docker](#docker)
+1. [Local Installation](#local-installation)
 1. [The Jupyter notebook](#the-jupyter-notebook)
 1. [Importing UWGeodynamics](#importing-uwgeodynamics)      
 1. [Working with Units](#working-with-units)
