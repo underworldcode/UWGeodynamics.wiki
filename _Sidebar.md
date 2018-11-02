@@ -18,18 +18,16 @@ __[[Manual]]__
 
 -->
 
-<!--
 __Tutorials__
 
-- [1 Simple Rift][rift]
-- [2 Melt][melttuto]
-- [3 Sandbox Extension][sandboxextension]
-- [4 Sandbox Compression][sandboxcompression]
-- [5 Simple Convergence][simpleconvergence]
-- [6 Simple Surface Processes][simplespm]
-- [7 Simple 3D Model][simple3d]
-- [7 ViscoElastic][viscoelastic]
--->
+1. [Simple Rift][rift]
+1. [Melt][melttuto]
+1. [Sandbox Extension][sandboxextension]
+1. [Sandbox Compression][sandboxcompression]
+1. [Simple Convergence][simpleconvergence]
+1. [Simple Surface Processes][simplespm]
+1. [Simple 3D Model][simple3d]
+1. [ViscoElastic][viscoelastic]
 
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
 [install]: https://github.com/rbeucher/UWGeodynamics/wiki/Install
