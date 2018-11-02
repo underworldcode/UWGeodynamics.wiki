@@ -239,13 +239,13 @@ There is a range of shapes available
 
 2D:
 
-- [Layer](#layer)(2D/3D)
-- [Polygon](#polygon)(2D)
-- [Box](#box)(2D)
-- [Disk](#disk)(2D) / [Spheres](#spheres)(3D)
-- [Annulus](#annulus)(2D)
-- [MultiShape](#multishape) (Combination of any of the above)(2D)
-- [HalfSpace](#halfspace)(3D)
+- [Layer](#layer) (2D/3D)
+- [Polygon](#polygon) (2D)
+- [Box](#box) (2D)
+- [Disk](#disk) (2D) / [Spheres](#spheres) (3D)
+- [Annulus](#annulus) (2D)
+- [MultiShape](#multishape) (Combination of any of the above) (2D)
+- [HalfSpace](#halfspace) (3D)
 
 
 #### Layer
