@@ -12,7 +12,8 @@
 1. [Thermal Boundary Conditions](#thermal-boundary-conditions)
 1. [Frictional Boundaries](#frictional-boundaries)
 1. [Passive tracers and grids](#passive-tracers-and-grids)
-1. [Running or Restarting a Model](#running-or-restarting-a-model)
+1. [Running the Model](#running-the-model)
+1. [Restarting the Model](#restarting-the-model)
 
 ## The Jupyter notebook
 
@@ -637,14 +638,13 @@ y = 32. * u.kilometer
 
 P = Model.add_passive_tracers(vertices=[x,y])
 ```
+### Tracer patterns / Finite Strain Ellipsis
 
 ### Visugrid
 
-## Running or Restarting a Model
+## Running the Model
 
 ### Model initialization
-
-### Running the Model
 
 Once your model is set up and initialize. You can run it using the *Model.run_for*
 method.
@@ -718,7 +718,7 @@ By default, the swarm and the swarm variables are saved every time the
 model reaches a checkpoint time (`restart_checkpoint=1`).
 
 
-### Restart the Model
+## Restarting the Model
 
 When checkpointing a model, the model state is not explicitely
 saved, only the mesh, swarms and explicitely saved variables are...
