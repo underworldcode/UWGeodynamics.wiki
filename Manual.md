@@ -658,6 +658,8 @@ You have 2 options:
 1. Specify an endTime
 ```python
    Model.run_for(endTime=1.0* u.megayears)
+   # which is equivalent to
+   Model.run_for(1.0*u.megayears)
 ```
 
 #### Specify a timestep
