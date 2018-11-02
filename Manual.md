@@ -517,7 +517,7 @@ left=[Vx, Vy, Vz]
 
 In the following example we set the boundary condition to be:
 
-- left wall: \\\(V_x = -1.0\\\) \text{cm / yr}$, $Vy=None$
+- left wall: \\V_x = -1.0\\ \text{cm / yr}$, $Vy=None$
 - right wall: $V_x = 1.0 \text{cm / yr}$, $Vy=None$
 - bottom wall: $V_x = None$, $V_y= 0.$ (free slip)
 
