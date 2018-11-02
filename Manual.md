@@ -640,16 +640,81 @@ P = Model.add_passive_tracers(vertices=[x,y])
 
 ### Visugrid
 
-
-
 ## Running or Restarting a Model
-
 
 ### Model initialization
 
 ### Running the Model
 
+Once your model is set up and initialize. You can run it using the *Model.run_for*
+method.
+
+You have 2 options:
+
+	1. Run the model for some given number of steps:
+	```python
+           Model.run_for(nstep=10)
+	```	  
+	1. Specify an endTime
+	```python
+	   Model.run_for(endTime=1.0* u.megayears)
+	```
+
+#### Specify a timestep
+
+UWGeodynamics calculates the time step automatically based on some
+numerical stability criteria. 
+You can force a specific time step or force the time step to
+be constant throughou	
+
 #### Saving data
+
+As your model is running you will need to save the results to files.
+
+The *Model.run_for* command provides a series of arguments to help
+you save the results at some regular.
+You can define:
+
+	1. A *checkpoint_interval*
+	```python
+           Model.run_for(endTime=1.0*u.megayears, 
+                         checkpoint_interval=0.1* u.megayears)
+	```
+	**The value passed to the checkpoint_interval must have 
+          units of time**
+	1. A list of checkpoint times:
+	```python
+           Model.run_for(endTime=1.0*u.megayears, 
+                         checkpoint_interval=0.1* u.megayears,
+                         checkpoint_times=[0.85 * u.megayears, 
+                                           0.21 * u.megayears])
+	```
+	**This can be used together or without the checkpoint_interval**
+
+UWGeodynamics will save all the fields defined in the GEO.rcParams["default.outputs"] list.
+You can change that list before running the model.
+
+### Checkpointing
+
+By checkpointing we mean saving the data required to restart the Model.
+This includes the *mesh*, the *swarm* and all the associated variables.
+
+However, as the swarm and the swarm variables can be very large and
+can take a lot of space on disk, one can decide to save them only
+every second, third, fourth etc. checkpoint step.
+
+This is done passing the *restart_checkpoint* argument to the *Model.run_for*
+function:
+
+```python
+Model.run_for(endTime=1.0*u.megayears, 
+              checkpoint_interval=0.1* u.megayears,
+	      restart_checkpoint=2
+```
+
+By default, the swarm and the swarm variables are saved every time the
+model reaches a checkpoint time.
+
 
 ### Restart the Model
 
