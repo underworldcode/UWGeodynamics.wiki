@@ -16,7 +16,10 @@ __[[Manual]]__
 - [Stress condition][stresscondition]
 - [Pure Shear example][pureshear]
 
-__[Tutorials (Geodynamic problems]__
+-->
+
+<!--
+__Tutorials__
 
 - [1 Simple Rift][rift]
 - [2 Melt][melttuto]
@@ -26,8 +29,6 @@ __[Tutorials (Geodynamic problems]__
 - [6 Simple Surface Processes][simplespm]
 - [7 Simple 3D Model][simple3d]
 - [7 ViscoElastic][viscoelastic]
-
-__[Parallelisation]__
 -->
 
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
