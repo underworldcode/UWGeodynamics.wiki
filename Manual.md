@@ -715,7 +715,7 @@ Model.run_for(endTime=1.0*u.megayears,
 ```
 
 By default, the swarm and the swarm variables are saved every time the
-model reaches a checkpoint time.
+model reaches a checkpoint time (`restart_checkpoint=1`).
 
 
 ### Restart the Model
