@@ -13,6 +13,7 @@
 1. [Mechanical Boundary Conditions](#mechanical-boundary-conditions)
 1. [Thermal Boundary Conditions](#thermal-boundary-conditions)
 1. [Frictional Boundaries](#frictional-boundaries)
+1. [Surface Processes](#surface-processes)
 1. [Passive tracers and grids](#passive-tracers-and-grids)
 1. [Running the Model](#running-the-model)
 1. [Restarting the Model](#restarting-the-model)
@@ -680,6 +681,41 @@ frictional boundary condition on.
 *friction* is the angle of friction (in degrees).
 *thickness* is the thickness of the boundary.
 
+## Surface Processes
+
+A range of basic surface processes function are available from the *surfaceProcesses* submodule.
+Surface processes are turned on once you have passed a valid surface processes function to
+the `surfaceProcesses` method of the `Model` object.
+ 
+Example:
+```python
+  import UWGeodynamics as GEO
+
+  Model.surfaceProcesses = GEO.surfaceProcesses.SedimentationThreshold(air=[air], sediment=[sediment], threshold=0. * u.meter)
+```
+
+Three simple function are available:
+
+1. Total Erosion Above Threshold (`ErosionThreshold`).
+2. Total Sedimentation Below Threshold (`SedimentationThreshold`)
+3. Combination of the 2 above. (`ErosionAndSedimentationThreshold`)
+
+
+### Coupling with Badlands
+
+UWGeodynamics provide a way to couple an Underworld model to Badlands.
+**More documentation needed**
+
+```python
+import UWGeodynamics as GEO
+
+Model.surfaceProcesses = GEO.surfaceProcesses.Badlands(
+    airIndex=[air.index], sedimentIndex=sediment.index,
+    XML="ressources/badlands.xml", resolution=1. * u.kilometer,
+    checkpoint_interval=0.01 * u.megayears)
+
+```
+ 
 ## Passive Tracers and Grids
 
 ### Passive tracers
