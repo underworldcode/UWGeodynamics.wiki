@@ -594,7 +594,7 @@ As an example, we will apply a velocity of $5.0\text{cm/yr}$ for the part of the
 [[/img/mechanicalBCs2.png]]
 
 
-### IndexSets
+### nodeSets
 
 (to be implemented)
 
@@ -659,7 +659,7 @@ node indices (global).
 ```python
 >>> nodes = [0, 1, 2]
 >>> Model.set_temperatureBCs(top=500. * u.degK, bottom=-0.22 * u.milliwatt / u.metre**2, bottom_material=Model,
-                             IndexSets=[(nodes, 273. * u.Kelvin)])
+                             nodeSets=[(nodes, 273. * u.Kelvin)])
 ```
 
 ## Frictional Boundaries
