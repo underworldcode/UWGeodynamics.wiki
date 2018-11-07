@@ -621,29 +621,12 @@ Defining boundary conditions for a 3D model is no different than above. The user
 
 ## Thermal Boundary Conditions
 
-
-```python
->>> import UWGeodynamics as GEO
-```
-
-```python
->>> u = GEO.u
-```
-
-
-```python
->>> Model = GEO.Model(elementRes=(64, 64),
-                      minCoord=(0. * u.kilometer, 0. * u.kilometer),
-                      maxCoord=(64. * u.kilometer, 64. * u.kilometer))
-```
-
-### Setting absolute temperatures
+### Setting absolute temperatures at the boundaries
 
 Setting the temperature at the top of a model to be $500 \text{kelvin}$ at the top and $1600 \text{kelvin}$ at the bottom is done as follow.
 
 ```python
 >>> Model.set_temperatureBCs(top=500. * u.degK, bottom=1600. * u.degK)
->>> Fig = Model.plot.temperature()
 ```
 [[/img/thermalBCs1.png]]
 
@@ -651,16 +634,32 @@ You can of course define temperatures on the sidewalls:
 
 ```python
 >>> Model.set_temperatureBCs(right=500. * u.degK, left=1600. * u.degK)
->>> Fig = Model.plot.temperature()
 ```
 [[/img/thermalBCs2.png]]
 
-### Setting Heat flux
+### Setting Heat flux at the boundaries
 
 ```python
->>> Model.capacity    = 1000. * u.joule / (u.kelvin * u.kilogram)
->>> Model.density = 3300 * u.kilogram / u.metre**3
 >>> Model.set_temperatureBCs(top=500. * u.degK, bottom=-0.22 * u.milliwatt / u.metre**2, bottom_material=Model)
+```
+
+### Fix the temperature of a Material
+
+```python
+>>> Model.set_temperatureBCs(top=500. * u.degK, bottom=-0.22 * u.milliwatt / u.metre**2, bottom_material=Model,
+                             materials=[(air, 273. * u.Kelvin)])
+```
+
+### Fix the temperature of some nodes using an IndexSet
+
+You can assign a temperature to a list of nodes by passing a list of
+node indices (global).
+
+
+```python
+>>> nodes = [0, 1, 2]
+>>> Model.set_temperatureBCs(top=500. * u.degK, bottom=-0.22 * u.milliwatt / u.metre**2, bottom_material=Model,
+                             IndexSets=[(nodes, 273. * u.Kelvin)])
 ```
 
 ## Frictional Boundaries
