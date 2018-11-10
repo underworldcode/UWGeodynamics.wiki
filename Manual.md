@@ -21,7 +21,7 @@
 ## Docker
 
 We strongly encourage users to run UWGeodynamics using the docker images we provide on 
-[Docker Hub](https://hub.docker.com/r/rbeucher/underworld2_geodynamics).
+[Docker Hub](https://hub.docker.com/r/underworldcode/uwgeodynamics).
 
 Docker containers provide and easy-way to set up and distribute applications. 
 They also provide a safe and consistent environment which facilitate debugging and reproducibility of models.
@@ -36,10 +36,8 @@ Users can start developping model as soon as they have downloaded the image, ind
 The software is available for Windows, MacOsx and Linux.
 Be aware that on linux the installation may differ depending on the distribution you are running.
 
-2. Open Kitematic and search for the **underworld2_geodynamics** image.
-3. Create a container by clicking on the *Create* button.
-
-[[/img/kitematic.gif|alt=octocat]]
+2. Open Kitematic and search for the **uwgeodynamics** image.
+3. Create a container by
 
 ### Starting a container:
 
