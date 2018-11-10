@@ -1,51 +1,36 @@
-# Menu
-* [Home][home]
-* Getting Started
-    - [Docker Container / Kitematic][gettingstarted]
-    - [Local Install][localinstall]
-    - [(NCI) Raijin Install][raijininstall]
-    - [Running on Pawsey Magnus][magnus]
-* Manual
-    - [Using SI units][Units]
-    - [Scaling a model][Scaling]
-    - [Creating a Model][The_Model]
-    - [Defining Materials and 2D Shapes][Materials2D]
-    - [Defining Materials and 3D Shapes][Materials3D]
-    - [Defining Rheologies][Rheologies]
-    - [Defining Mechanical Boundary Conditions][MechanicalBCs]
-    - [Defining Thermal Boundary Conditions][ThermalBCs]
-    - [Defining Frictional boundaries][FrictionalBCs]
-    - [Running a Model][RunModel]
-    - [Saving data][SavingData]
-    - [Tracking with Passive tracers][PassiveTracers]
-    - [Visugrids][Visugrids]
-    - [Static vs Deforming Mesh][StaticVsDeformingMesh]
-    - [Quick Visualisation][Viz]
-    - [Modeling Melt][Melt]
-    - [Setting up a 3D Model][3D]
-    - [Personalising UWGeodynamics][configureUWGeo]
-* Examples (Classic Underworld examples)
-    - [Steady State heat][steadystateheat]
-    - [Convection][convection]
-    - [Blankenbach Benchmark][blankenbach]
-    - [Stokes sinker][stokessinker]
-    - [Slab Subduction][slabsubduction]
-    - [Stress condition][stresscondition]
-    - [Pure Shear example][pureshear]
-* Tutorials (Geodynamic problems)
-    - [1 Simple Rift][rift]
-    - [2 Melt][melttuto]
-    - [3 Sandbox Extension][sandboxextension]
-    - [4 Sandbox Compression][sandboxcompression]
-    - [5 Simple Convergence][simpleconvergence]
-    - [6 Simple Surface Processes][simplespm]
-    - [7 Simple 3D Model][simple3d]
-    - [7 ViscoElastic][viscoelastic]
-* Parallelisation
-    
-[home]: https://github.com/rbeucher/UWGeodynamics/wiki
+
+__[[Home]]__
+
+__[[About]]__
+
+__[[Contact]]__
+
+__[[Manual]]__
+
+<!---
+- [Steady State heat][steadystateheat]
+- [Convection][convection]
+- [Blankenbach Benchmark][blankenbach]
+- [Stokes sinker][stokessinker]
+- [Slab Subduction][slabsubduction]
+- [Stress condition][stresscondition]
+- [Pure Shear example][pureshear]
+
+-->
+
+__Tutorials__
+
+1. [Simple Rift][rift]
+1. [Melt][melttuto]
+1. [Sandbox Extension][sandboxextension]
+1. [Sandbox Compression][sandboxcompression]
+1. [Simple Convergence][simpleconvergence]
+1. [Simple Surface Processes][simplespm]
+1. [Simple 3D Model][simple3d]
+1. [ViscoElastic][viscoelastic]
+
 [gettingstarted]: https://github.com/rbeucher/UWGeodynamics/wiki/Getting_started
-[localinstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
+[install]: https://github.com/rbeucher/UWGeodynamics/wiki/Install
 [mpirun]: https://github.com/badlands-model/pyBadlands/wiki/Using-mpirun
 [raijininstall]: https://github.com/rbeucher/UWGeodynamics/wiki/Local_install
 [magnus]: https://github.com/rbeucher/UWGeodynamics/wiki/Magnus
@@ -62,6 +47,7 @@
 [ThermalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/ThermalBCs
 [FrictionalBCs]:https://github.com/rbeucher/UWGeodynamics/wiki/FrictionalBCs
 [RunModel]:https://github.com/rbeucher/UWGeodynamics/wiki/RunModel
+[Restart]:https://github.com/rbeucher/UWGeodynamics/wiki/Restart
 [SavingData]:https://github.com/rbeucher/UWGeodynamics/wiki/SavingData
 [PassiveTracers]:https://github.com/rbeucher/UWGeodynamics/wiki/PassiveTracers
 [Visugrids]:https://github.com/rbeucher/UWGeodynamics/wiki/Visugrids
@@ -71,7 +57,7 @@
 [3D]:https://github.com/rbeucher/UWGeodynamics/wiki/3D
 [configureUWGeo]:https://github.com/rbeucher/UWGeodynamics/wiki/configureUWGeo
 
-    
+
 
 [steadystateheat]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_01_Steady_State_Heat.ipynb
 [convection]: http://nbviewer.jupyter.org/github/rbeucher/UWGeodynamics/blob/master/examples/1_02_Convection_Example.ipynb
