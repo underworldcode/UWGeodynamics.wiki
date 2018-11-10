@@ -37,7 +37,7 @@ The software is available for Windows, MacOsx and Linux.
 Be aware that on linux the installation may differ depending on the distribution you are running.
 
 2. Open Kitematic and search for the **uwgeodynamics** image.
-3. Create a container by
+3. Create a container by clicking on the create button. 
 
 ### Starting a container:
 
