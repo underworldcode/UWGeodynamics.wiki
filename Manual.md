@@ -51,7 +51,7 @@ It is the location you will use to save your results.
 ## Requirements
 
 - Python >= 3.5
-- A Working version of Underworld2 >=2.6.0 (Please refer to the Underworld documentation)
+- A Working version of Underworld2 >=2.7.0 (Please refer to the Underworld documentation) 
 - pint >= 0.8
 
 ## Install UWGeodynamics
