@@ -449,7 +449,6 @@ Fig = Model.plot.density(figsize=(400, 400))
 ```python
 >>> viscosity = GEO.ViscousCreep(preExponentialFactor=1.0, 
                                  stressExponent=1.0, 
-                                 defaultStrainRateInvariant=1e-13 / u.second, 
                                  activationVolume=0., 
                                  activationEnergy=200 * u.kilojoules,
                                  waterFugacity=0.0,
