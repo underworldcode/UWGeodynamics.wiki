@@ -36,6 +36,8 @@ __Tutorials__
 1. [Simple Surface Processes][simplespm]
 1. [Simple 3D Model][simple3d]
 1. [ViscoElastic][viscoelastic]
+1. [Passive Margin Extension][passivemargin]
+1. [Thrusts wedge][thrustwedge]
 
 [gettingstarted]: https://github.com/underworldcode/UWGeodynamics/wiki/Getting_started
 [install]: https://github.com/underworldcode/UWGeodynamics/wiki/Install
@@ -84,6 +86,8 @@ __Tutorials__
 [simplespm]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/master/tutorials/Tutorial_6_Simple_Surface_Processes.ipynb
 [simple3d]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/master/tutorials/Tutorial_7_3D_Lithospheric_Model.ipynb
 [viscoelastic]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/master/tutorials/Tutorial_8_Subduction_ViscoElastic.ipynb
+[passivemargin]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/master/tutorials/Tutorial_9_passive_margins.ipynb
+[thrustwedge]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/master/tutorials/Tutorial_10_Thrust_Wedges.ipynb
 
 [subduction1]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/development/benchmarks/2D_Self_Subduction_Case1.ipynb
 [subduction2]: http://nbviewer.jupyter.org/github/underworldcode/UWGeodynamics/blob/development/benchmarks/2D_Self_Subduction_Case2.ipynb
